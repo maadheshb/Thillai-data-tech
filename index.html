@@ -1,314 +1,73 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html><html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TDT ONE | Thillai Data Tech</title>
-<link rel="icon" href="tdt-logo.jpeg">
+<link rel="icon" href="tdt-logo.jpeg"><style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+:root{--green:#16a36a;--purple:#7139c5;--dark:#182334;--light:#f7f8fc}
+body{font-family:Arial,sans-serif;background:var(--light);color:var(--dark)}
 
-<style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-scroll-behavior:smooth;
-}
+header{background:white;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:1000;box-shadow:0 2px 12px #0001;flex-wrap:wrap;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:bold}
+.logo img{width:45px;height:45px;object-fit:contain}
+.logo span{color:var(--purple)}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a{text-decoration:none;color:#333;font-size:13px;font-weight:bold}
+nav a:hover{color:var(--green)}
 
-:root{
---green:#16a36a;
---purple:#7139c5;
---dark:#182334;
---light:#f7f8fc;
-}
+.hero{padding:100px 8%;color:white;text-align:center;background:linear-gradient(120deg,#128d60,#6334b4)}
+.hero h1{font-size:48px;margin-bottom:18px}
+.hero p{font-size:17px;line-height:1.8}
 
-body{
-font-family:Arial,sans-serif;
-background:var(--light);
-color:var(--dark);
-}
+.btn{display:inline-block;padding:13px 24px;margin:15px 5px;background:white;color:var(--purple);border-radius:8px;text-decoration:none;font-weight:bold;border:none;cursor:pointer}
+.btn.green{background:var(--green);color:white}
 
-header{
-background:white;
-padding:15px 5%;
-display:flex;
-justify-content:space-between;
-align-items:center;
-position:sticky;
-top:0;
-z-index:1000;
-box-shadow:0 2px 12px #0001;
-flex-wrap:wrap;
-gap:12px;
-}
+section{padding:65px 7%}
+.heading{text-align:center;font-size:32px;margin-bottom:35px}
+.heading span{color:var(--purple)}
 
-.logo{
-display:flex;
-align-items:center;
-gap:10px;
-font-size:23px;
-font-weight:bold;
-}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.founder-img{width:100%;max-width:350px;height:350px;object-fit:cover;border-radius:20px;background:#e5e5e5}
+.about p{line-height:1.8;margin-top:12px;color:#555}
 
-.logo img{
-width:45px;
-height:45px;
-object-fit:contain;
-}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:white;padding:25px;border-radius:15px;box-shadow:0 5px 20px #0000000b;border:1px solid #eee;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:var(--green)}
+.card h3{color:var(--purple);margin-bottom:12px}
+.card p{color:#666;line-height:1.7;font-size:14px}
+.price{font-size:23px;font-weight:bold;color:var(--green);margin:15px 0}
+.tag{display:inline-block;background:#e6f7ed;color:#168653;padding:6px 12px;border-radius:20px;font-size:12px;margin:10px 0}
+.card button{background:var(--purple);color:white;border:0;padding:10px 16px;border-radius:7px;margin-top:15px;cursor:pointer}
+.hub-card{text-align:center}
+.app-icon{width:70px;height:70px;border-radius:17px;background:linear-gradient(135deg,var(--green),var(--purple));color:white;display:grid;place-items:center;font-size:27px;font-weight:bold;margin:0 auto 15px}
+.app-icon img{width:100%;height:100%;object-fit:cover;border-radius:17px}
 
-.logo span{
-color:var(--purple);
-}
+.contact{background:#eeeaf8}
+.contact-info{text-align:center;margin-bottom:30px}
+.contact-info p{color:#555;line-height:1.8}
 
-nav{
-display:flex;
-gap:16px;
-flex-wrap:wrap;
-}
-
-nav a{
-text-decoration:none;
-color:#333;
-font-size:13px;
-font-weight:bold;
-}
-
-nav a:hover{
-color:var(--green);
-}
-
-.hero{
-padding:100px 8%;
-color:white;
-text-align:center;
-background:linear-gradient(120deg,#128d60,#6334b4);
-}
-
-.hero h1{
-font-size:48px;
-margin-bottom:18px;
-}
-
-.hero p{
-font-size:17px;
-line-height:1.8;
-}
-
-.btn{
-display:inline-block;
-padding:13px 24px;
-margin:15px 5px;
-background:white;
-color:var(--purple);
-border-radius:8px;
-text-decoration:none;
-font-weight:bold;
-border:none;
-cursor:pointer;
-}
-
-.btn.green{
-background:var(--green);
-color:white;
-}
-
-section{
-padding:65px 7%;
-}
-
-.heading{
-text-align:center;
-font-size:32px;
-margin-bottom:35px;
-}
-
-.heading span{
-color:var(--purple);
-}
-
-.about{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:35px;
-align-items:center;
-}
-
-.founder-img{
-width:100%;
-max-width:350px;
-height:350px;
-object-fit:cover;
-border-radius:20px;
-background:#e5e5e5;
-}
-
-.about p{
-line-height:1.8;
-margin-top:12px;
-color:#555;
-}
-
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:22px;
-}
-
-.card{
-background:white;
-padding:25px;
-border-radius:15px;
-box-shadow:0 5px 20px #0000000b;
-border:1px solid #eee;
-transition:.3s;
-}
-
-.card:hover{
-transform:translateY(-5px);
-border-color:var(--green);
-}
-
-.card h3{
-color:var(--purple);
-margin-bottom:12px;
-}
-
-.card p{
-color:#666;
-line-height:1.7;
-font-size:14px;
-}
-
-.price{
-font-size:23px;
-font-weight:bold;
-color:var(--green);
-margin:15px 0;
-}
-
-.tag{
-display:inline-block;
-background:#e6f7ed;
-color:#168653;
-padding:6px 12px;
-border-radius:20px;
-font-size:12px;
-margin:10px 0;
-}
-
-.card button{
-background:var(--purple);
-color:white;
-border:0;
-padding:10px 16px;
-border-radius:7px;
-margin-top:15px;
-cursor:pointer;
-}
-
-.hub-card{
-text-align:center;
-}
-
-.app-icon{
-width:70px;
-height:70px;
-border-radius:17px;
-background:linear-gradient(135deg,var(--green),var(--purple));
-color:white;
-display:grid;
-place-items:center;
-font-size:27px;
-font-weight:bold;
-margin:0 auto 15px;
-}
-
-.app-icon img{
-width:100%;
-height:100%;
-object-fit:cover;
-border-radius:17px;
-}
-
-.contact{
-background:#eeeaf8;
-}
-
-.contact-info{
-text-align:center;
-margin-bottom:30px;
-}
-
-.contact-info p{
-color:#555;
-line-height:1.8;
-}
-
-footer{
-background:#172334;
-color:white;
-padding:40px 7%;
-text-align:center;
-line-height:2;
-}
-
-footer .logo{
-justify-content:center;
-margin-bottom:12px;
-}
-
-footer a{
-color:#8de0b5;
-text-decoration:none;
-}
+footer{background:#172334;color:white;padding:40px 7%;text-align:center;line-height:2}
+footer .logo{justify-content:center;margin-bottom:12px}
+footer a{color:#8de0b5;text-decoration:none}
 
 @media(max-width:750px){
-
-header{
-justify-content:center;
+header{justify-content:center}
+nav{justify-content:center;gap:12px}
+.hero h1{font-size:34px}
+.about{grid-template-columns:1fr;text-align:center}
+.founder-img{margin:auto}
+section{padding:48px 5%}
 }
-
-nav{
-justify-content:center;
-gap:12px;
-}
-
-.hero h1{
-font-size:34px;
-}
-
-.about{
-grid-template-columns:1fr;
-text-align:center;
-}
-
-.founder-img{
-margin:auto;
-}
-
-section{
-padding:48px 5%;
-}
-
-}
-</style>
-</head>
-
-<body>
-
-<!-- HEADER -->
-
-<header>
-
+</style></head><body><!-- HEADER --><header>
 <div class="logo">
-<img src="tdt-logo.jpeg" alt="TDT Logo"
-onerror="this.style.display='none'">
+<img src="tdt-logo.jpeg" alt="TDT Logo" onerror="this.style.display='none'">
 <div>TDT <span>ONE</span></div>
-</div>
-
-<nav>
+</div><nav>
 <a href="#home">Home</a>
 <a href="#about">About</a>
 <a href="#founder">Founder</a>
+<a href="#md">MD</a>
 <a href="#hub">TDT Hub</a>
 <a href="#services">Services</a>
 <a href="#pricing">Pricing</a>
@@ -316,590 +75,214 @@ onerror="this.style.display='none'">
 <a href="#classes">Classes</a>
 <a href="#contact">Contact</a>
 </nav>
-
-</header>
-
-
-<!-- HOME -->
-
-<div class="hero" id="home">
-
+</header><!-- HOME --><div class="hero" id="home">
 <h1>Everything Digital. One Platform.</h1>
-
-<p>
-Welcome to TDT ONE – Your digital destination for applications,
-technology services, business solutions and learning opportunities.
-</p>
-
+<p>Welcome to TDT ONE – Your digital destination for applications, technology services, business solutions and learning opportunities.</p>
 <a href="#hub" class="btn">Explore TDT Hub</a>
-
 <a href="#services" class="btn green">Our Services</a>
-
-</div>
-
-
-<!-- ABOUT -->
-
-<section id="about">
-
-<h2 class="heading">
-About <span>Thillai Data Tech</span>
-</h2>
-
+</div><!-- ABOUT --><section id="about">
+<h2 class="heading">About <span>Thillai Data Tech</span></h2>
 <div class="about">
-
 <div>
 <h2>Welcome to TDT ONE</h2>
-
-<p>
-Thillai Data Tech is a technology-focused platform providing
-digital services, application solutions, business support
-and learning opportunities.
-</p>
-
-<p>
-Our goal is to help individuals and businesses explore
-technology through accessible digital solutions.
-</p>
+<p>Thillai Data Tech is a technology-focused platform providing digital services, application solutions, business support and learning opportunities.</p>
+<p>Our goal is to help individuals and businesses explore technology through accessible digital solutions.</p>
 </div>
-
 <div class="card">
-
 <h3>Our Vision</h3>
-
-<p>
-To create accessible and useful digital solutions
-for businesses and individuals.
-</p>
-
+<p>To create accessible and useful digital solutions for businesses and individuals.</p>
 <br>
-
 <h3>Our Mission</h3>
-
-<p>
-To provide innovative services, useful applications
-and technology-based learning opportunities.
-</p>
-
+<p>To provide innovative services, useful applications and technology-based learning opportunities.</p>
 </div>
-
 </div>
-</section>
-
-
-<!-- FOUNDER -->
-
-<section id="founder" style="background:#f0ecfa">
-
-<h2 class="heading">
-Meet Our <span>Founder</span>
-</h2>
-
+</section><!-- FOUNDER --><section id="founder" style="background:#f0ecfa">
+<h2 class="heading">Meet Our <span>Founder</span></h2>
 <div class="about">
-
 <div style="text-align:center">
-
-<img src="founder.png"
-class="founder-img"
-alt="Founder Photo">
-
+<img src="founder.png" class="founder-img" alt="Founder Photo">
 </div>
-
 <div>
-
 <h2>Maadhesh B.</h2>
-
-<h3 style="color:#7139c5;margin:10px 0">
-Founder – Thillai Data Tech
-</h3>
-
-<p>
-Welcome to TDT ONE. Our vision is to make digital services,
-technology solutions and learning opportunities accessible
-through one platform.
-</p>
-
-<p>
-We believe in innovation, creativity and continuous learning.
-</p>
-
+<h3 style="color:#7139c5;margin:10px 0">Founder – Thillai Data Tech</h3>
+<p>Welcome to TDT ONE. Our vision is to make digital services, technology solutions and learning opportunities accessible through one platform.</p>
+<p>We believe in innovation, creativity and continuous learning.</p>
+<span class="tag">Founder</span>
 </div>
 </div>
-</section>
-
-
-<!-- TDT HUB -->
-
-<section id="hub">
-
-<h2 class="heading">
-TDT <span>Hub</span>
-</h2>
-
-<p style="text-align:center;margin-bottom:30px">
-Discover and download applications developed by TDT.
-</p>
-
-<div class="cards">
-
-<!-- APPLICATION 1 -->
-
-<div class="card hub-card">
-
+</section><!-- MANAGING DIRECTOR --><section id="md">
+<h2 class="heading">Meet Our <span>Managing Director</span></h2>
+<div class="about">
+<div style="text-align:center">
+<img src="md-photo.png" class="founder-img" alt="Managing Director Photo">
+</div>
+<div>
+<h2>Purushothaman J</h2>
+<h3 style="color:#7139c5;margin:10px 0">Managing Director – Thillai Data Tech</h3>
+<p>As Managing Director of Thillai Data Tech, Purushothaman J contributes to organizational management, team coordination and business development.</p>
+<p>His role focuses on supporting company operations, coordinating activities and contributing to the growth and development of Thillai Data Tech.</p>
+<span class="tag">Management Team</span>
+</div>
+</div>
+</section><!-- TDT HUB --><section id="hub">
+<h2 class="heading">TDT <span>Hub</span></h2>
+<p style="text-align:center;margin-bottom:30px">Discover and download applications developed by TDT.</p>
+<div class="cards"><div class="card hub-card">
 <div class="app-icon">T</div>
-
 <h3>TDT One</h3>
-
-<p>
-Explore the digital ecosystem of Thillai Data Tech.
-</p>
-
+<p>Explore the digital ecosystem of Thillai Data Tech.</p>
 <span class="tag">Available Soon</span>
-
 <p>Version: 1.0</p>
-
-<a href="apps/tdt-one.apk"
-download
-class="btn green">
-Download APK
-</a>
-
-</div>
-
-
-<!-- APPLICATION 2 -->
-
-<div class="card hub-card">
-
+<a href="apps/tdt-one.apk" download class="btn green">Download APK</a>
+</div><div class="card hub-card">
 <div class="app-icon">H</div>
-
 <h3>TDT Hub</h3>
-
-<p>
-Explore applications and digital tools.
-</p>
-
+<p>Explore applications and digital tools.</p>
 <span class="tag">Coming Soon</span>
-
-</div>
-
-
-<!-- UPCOMING APPLICATION -->
-
-<div class="card hub-card">
-
+</div><div class="card hub-card">
 <div class="app-icon">+</div>
-
 <h3>Upcoming Applications</h3>
-
-<p>
-Discover applications coming soon to TDT Hub.
-</p>
-
+<p>Discover applications coming soon to TDT Hub.</p>
 <span class="tag">Coming Soon</span>
-
-</div>
-
-</div>
-</section>
-
-
-<!-- SERVICES -->
-
-<section id="services" style="background:#f0ecfa">
-
-<h2 class="heading">
-Our <span>Services</span>
-</h2>
-
-<div class="cards">
-
-<div class="card">
+</div></div>
+</section><!-- SERVICES --><section id="services" style="background:#f0ecfa">
+<h2 class="heading">Our <span>Services</span></h2>
+<div class="cards"><div class="card">
 <h3>Website Development</h3>
-<p>
-Responsive business websites, landing pages,
-website creation and design.
-</p>
-</div>
-
-<div class="card">
+<p>Responsive business websites, landing pages, website creation and design.</p>
+</div><div class="card">
 <h3>Data Analytics</h3>
-<p>
-Data cleaning, analysis, Excel reports
-and Power BI dashboards.
-</p>
-</div>
-
-<div class="card">
+<p>Data cleaning, analysis, Excel reports and Power BI dashboards.</p>
+</div><div class="card">
 <h3>Business Solutions</h3>
-<p>
-Digital support and technology solutions
-for businesses.
-</p>
-</div>
-
-<div class="card">
+<p>Digital support and technology solutions for businesses.</p>
+</div><div class="card">
 <h3>Branding & Design</h3>
-<p>
-Creative branding, promotional designs
-and visual identity.
-</p>
-</div>
-
-<div class="card">
+<p>Creative branding, promotional designs and visual identity.</p>
+</div><div class="card">
 <h3>Business Development</h3>
-<p>
-Digital growth support and business
-development services.
-</p>
-</div>
-
-<div class="card">
+<p>Digital growth support and business development services.</p>
+</div><div class="card">
 <h3>Support Services</h3>
-<p>
-Technical assistance and digital
-service support.
-</p>
-</div>
-
-</div>
-</section>
-
-
-<!-- PRICING -->
-
-<section id="pricing">
-
-<h2 class="heading">
-Service <span>Pricing</span>
-</h2>
-
-<p style="text-align:center;margin-bottom:30px;color:#666">
-Sample starting prices. Final pricing depends on requirements.
-</p>
-
-<div class="cards">
-
-<div class="card">
+<p>Technical assistance and digital service support.</p>
+</div></div>
+</section><!-- PRICING --><section id="pricing">
+<h2 class="heading">Service <span>Pricing</span></h2>
+<p style="text-align:center;margin-bottom:30px;color:#666">Sample starting prices. Final pricing depends on requirements.</p><div class="cards"><div class="card">
 <h3>Basic Website</h3>
 <p>Simple responsive website.</p>
 <div class="price">₹1,999+</div>
 <a class="btn green" href="#contact">Get Quote</a>
-</div>
-
-<div class="card">
+</div><div class="card">
 <h3>Business Website</h3>
 <p>Professional multi-section business website.</p>
 <div class="price">₹4,999+</div>
 <a class="btn green" href="#contact">Get Quote</a>
-</div>
-
-<div class="card">
+</div><div class="card">
 <h3>Data Analytics</h3>
 <p>Excel data cleaning and basic analysis.</p>
 <div class="price">₹999+</div>
 <a class="btn green" href="#contact">Get Quote</a>
-</div>
-
-<div class="card">
+</div><div class="card">
 <h3>Power BI Dashboard</h3>
 <p>Interactive business dashboard.</p>
 <div class="price">₹1,499+</div>
 <a class="btn green" href="#contact">Get Quote</a>
-</div>
-
-<div class="card">
+</div><div class="card">
 <h3>Branding & Design</h3>
 <p>Basic logo and creative design services.</p>
 <div class="price">₹499+</div>
 <a class="btn green" href="#contact">Get Quote</a>
-</div>
-
-<div class="card">
+</div><div class="card">
 <h3>Custom Solutions</h3>
 <p>Customized solutions based on requirements.</p>
 <div class="price">Contact Us</div>
 <a class="btn green" href="#contact">Get Quote</a>
-</div>
-
-</div>
-</section>
-
-
-<!-- INTERNSHIPS -->
-
-<section id="internships" style="background:#f0ecfa">
-
-<h2 class="heading">
-Internship <span>Opportunities</span>
-</h2>
-
-<div class="cards">
-
-<div class="card">
-
+</div></div>
+</section><!-- INTERNSHIPS --><section id="internships" style="background:#f0ecfa">
+<h2 class="heading">Internship <span>Opportunities</span></h2>
+<div class="cards"><div class="card">
 <h3>Virtual Internship</h3>
-
-<p>
-Explore available internship opportunities,
-eligibility, duration and certificate details.
-</p>
-
+<p>Explore available internship opportunities, eligibility, duration and certificate details.</p>
 <a href="#contact" class="btn green">Apply Now</a>
-
-</div>
-
-<div class="card">
-
+</div><div class="card">
 <h3>Training Programs</h3>
-
-<p>
-Learn practical skills through technology-based
-training programs.
-</p>
-
+<p>Learn practical skills through technology-based training programs.</p>
 <a href="#contact" class="btn green">Enquire Now</a>
-
-</div>
-
-</div>
-</section>
-
-
-<!-- VIRTUAL CLASSES -->
-
-<section id="classes">
-
-<h2 class="heading">
-Virtual <span>Classes</span>
-</h2>
-
-<div class="cards">
-
-<div class="card">
-
+</div></div>
+</section><!-- VIRTUAL CLASSES --><section id="classes">
+<h2 class="heading">Virtual <span>Classes</span></h2>
+<div class="cards"><div class="card">
 <h3>Technology Courses</h3>
-
-<p>
-Explore programming and technology
-learning opportunities.
-</p>
-
+<p>Explore programming and technology learning opportunities.</p>
 <a href="#contact" class="btn green">Register</a>
-
-</div>
-
-<div class="card">
-
+</div><div class="card">
 <h3>Data Analytics Courses</h3>
-
-<p>
-Learn Excel, Python, SQL and data visualization.
-</p>
-
+<p>Learn Excel, Python, SQL and data visualization.</p>
 <a href="#contact" class="btn green">Register</a>
-
-</div>
-
-</div>
-</section>
-
-
-<!-- BUSINESS SOLUTIONS -->
-
-<section style="background:#f0ecfa">
-
-<h2 class="heading">
-Business <span>Solutions</span>
-</h2>
-
-<div class="cards">
-
-<div class="card">
+</div></div>
+</section><!-- BUSINESS SOLUTIONS --><section style="background:#f0ecfa">
+<h2 class="heading">Business <span>Solutions</span></h2>
+<div class="cards"><div class="card">
 <h3>Digital Transformation</h3>
-<p>
-Technology-based solutions to improve
-business operations.
-</p>
-</div>
-
-<div class="card">
+<p>Technology-based solutions to improve business operations.</p>
+</div><div class="card">
 <h3>Business Reporting</h3>
-<p>
-Data reports and dashboards
-for business insights.
-</p>
-</div>
-
-<div class="card">
+<p>Data reports and dashboards for business insights.</p>
+</div><div class="card">
 <h3>Digital Presence</h3>
-<p>
-Website and digital branding
-support for businesses.
-</p>
-</div>
-
-</div>
-</section>
-
-
-<!-- CONTACT US -->
-
-<section id="contact" class="contact">
-
-<h2 class="heading">
-Contact <span>Us</span>
-</h2>
-
+<p>Website and digital branding support for businesses.</p>
+</div></div>
+</section><!-- CONTACT --><section id="contact" class="contact">
+<h2 class="heading">Contact <span>Us</span></h2>
 <div class="contact-info">
-
-<p>
-Connect with Thillai Data Tech through
-your favourite platform.
-</p>
-
-</div>
-
-<div class="cards">
-
-<!-- WHATSAPP -->
-
-<div class="card hub-card">
-
+<p>Connect with Thillai Data Tech through your favourite platform.</p>
+</div><div class="cards"><div class="card hub-card">
 <div class="app-icon">W</div>
-
 <h3>WhatsApp</h3>
-
-<p>
-Contact us directly through WhatsApp.
-</p>
-
-<a href="https://wa.me/918903763714"
-target="_blank"
-rel="noopener"
-class="btn green">
-
-Open WhatsApp
-
-</a>
-
-</div>
-
-
-<!-- INSTAGRAM -->
-
-<div class="card hub-card">
-
+<p>Contact us directly through WhatsApp.</p>
+<a href="https://wa.me/918903763714" target="_blank" rel="noopener" class="btn green">Open WhatsApp</a>
+</div><div class="card hub-card">
 <div class="app-icon">I</div>
-
 <h3>Instagram</h3>
-
-<p>
-Follow Thillai Data Tech on Instagram.
-</p>
-
-<a href="https://www.instagram.com/thillai_data_tech/"
-target="_blank"
-rel="noopener"
-class="btn green">
-
-Open Instagram
-
-</a>
-
-</div>
-
-
-<!-- EMAIL -->
-
-<div class="card hub-card">
-
+<p>Follow Thillai Data Tech on Instagram.</p>
+<a href="https://www.instagram.com/thillai_data_tech/" target="_blank" rel="noopener" class="btn green">Open Instagram</a>
+</div><div class="card hub-card">
 <div class="app-icon">@</div>
-
 <h3>Email</h3>
-
-<p>
-Send your enquiry directly to our official email.
-</p>
-
-<a href="mailto:thillaidatatech@gmail.com"
-class="btn green">
-
-Send Email
-
-</a>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- FOOTER -->
-
-<footer>
-
+<p>Send your enquiry directly to our official email.</p>
+<a href="mailto:thillaidatatech@gmail.com" class="btn green">Send Email</a>
+</div></div>
+</section><!-- FOOTER --><footer>
 <div class="logo">
-
-<img src="tdt-logo.png"
-alt="TDT Logo"
-onerror="this.style.display='none'">
-
-<div>
-TDT <span style="color:#9c79eb">ONE</span>
+<img src="tdt-logo.jpeg" alt="TDT Logo" onerror="this.style.display='none'">
+<div>TDT <span style="color:#9c79eb">ONE</span></div>
 </div>
-
-</div>
-
 <p>By Thillai Data Tech</p>
-
 <p>Everything Digital. One Platform.</p>
-
 <p>
 <a href="#home">Home</a> |
 <a href="#services">Services</a> |
 <a href="#hub">TDT Hub</a> |
 <a href="#contact">Contact</a>
 </p>
-
-<p>
-© 2026 Thillai Data Tech. All Rights Reserved.
-</p>
-
-</footer>
-
-
-<script>
-
-// CONTACT DETAILS
-
+<p>© 2026 Thillai Data Tech. All Rights Reserved.</p>
+</footer><script>
 const WHATSAPP_NUMBER = "918903763714";
 const INSTAGRAM_ID = "thillai_data_tech";
 const EMAIL_ID = "thillaidatatech@gmail.com";
 
-// Email enquiry helper
-
 function sendEnquiry(service){
-
-const subject = encodeURIComponent(
-"TDT ONE Enquiry - " + service
-);
-
+const subject = encodeURIComponent("TDT ONE Enquiry - " + service);
 const body = encodeURIComponent(
 "Hello Thillai Data Tech,\n\n" +
 "I am interested in: " + service +
 "\n\nPlease share more details."
 );
-
 window.location.href =
 "mailto:" + EMAIL_ID +
 "?subject=" + subject +
 "&body=" + body;
-
 }
-
-</script>
-
-</body>
+</script></body>
 </html>
